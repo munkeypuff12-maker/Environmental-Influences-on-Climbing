@@ -28,7 +28,7 @@ A comprehensive notebook covering the data processing, exploratory analysis, and
    - Calculate annual regional climate averages
 
 4. **Phase 3: Data Integration**
-   - Match geographic regions to ERA5 grid points
+   - Match geographic regions to ERA5 grid point
    - Combine climate measurements with first-ascent records
    - Construct a region-year dataset
 
