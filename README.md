@@ -1,1 +1,0 @@
-# Environmental-Influences-on-Climbing
