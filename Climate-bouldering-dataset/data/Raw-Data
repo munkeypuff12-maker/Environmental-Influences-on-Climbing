@@ -1,0 +1,16 @@
+## Raw Data Access
+
+The original ERA5 climate dataset is approximately 13 GB and is not included in this GitHub repository due to its large file size.
+
+**Source:** [Copernicus Climate Data Store – ERA5 Monthly Averaged Data on Single Levels](https://cds.climate.copernicus.eu/)
+
+**Dataset details:**
+- Dataset: ERA5 Monthly Averaged Data on Single Levels
+- Time period: 1960–2025
+- Geographic coverage: Global
+- Spatial resolution: 0.25° × 0.25°
+- Format: NetCDF
+
+The original dataset was downloaded from the Copernicus Climate Data Store, processed using Python and Xarray, and combined with OpenBeta bouldering data.
+
+The processed dataset is available in `data/processed/bouldering_climate_analysis.csv`.
